@@ -1,6 +1,6 @@
 # Art sleep screens for the reMarkable Paper Pro
 
-5,566 sleep screens for the reMarkable Paper Pro, made from museum paintings. Each one is cut to the screen
+10,378 sleep screens for the reMarkable Paper Pro, made from museum paintings. Each one is cut to the screen
 and signed with a small caption: who painted it, what it is called, when, and where it hangs.
 
 ![Four sample sleep screens](samples/samples.jpg)
@@ -29,6 +29,11 @@ The caption at full size:
 | pack-03 | 383 | 617 | Thomas Gainsborough, Portrait of a Young Woman, Called Miss Sparrow |
 | pack-04 | 595 | 405 | attributed to Lucas van Leyden, Virgin and Child |
 | pack-05 | 546 | 454 | Jacob Maris, A Polder Landscape after a Thunderstorm |
+| pack-06 | 542 | 458 | Jehan-Georges Vibert, A Night Class |
+| pack-07 | 592 | 408 | Johannes Glauber, Arcadian Landscape with Jupiter and Io |
+| pack-08 | 603 | 397 | Joseph Decker, Grapes |
+| pack-09 | 688 | 312 | Unknown artist, The false Mansur punished before the judge and expelled from the city, from a Tuti-nama (Tales of a Parrot): Seventeenth Night |
+| pack-10 | 578 | 234 | Giovanni Battista Tiepolo, Allegorical Figure Representing Temperance |
 
 `catalogue/pack-NN.csv` lists every picture: file name, artist, title, the museum and its own object number; from
 pack 01 on also year, rank and the Wikidata item. `catalogue/pack-NN.sha256` holds the checksum of every PNG; check
@@ -36,7 +41,23 @@ an unpacked pack with `cd pack-NN && sha256sum -c ../catalogue/pack-NN.sha256`.
 
 ## Download
 
-The packs are on the [releases page](https://github.com/weyfy/remarkable-art-sleep-screens/releases).
+Every file is a plain zip and unpacks on its own. A pack is complete when all its files are unpacked into the same place.
+
+| Pack | Files |
+|---|---|
+| pack-00 | [pack-00-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-00-landscape-1.zip) · [pack-00-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-00-portrait-1.zip) |
+| pack-01 | [pack-01-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-01-landscape-1.zip) · [pack-01-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-01-landscape-2.zip) · [pack-01-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-01-portrait-1.zip) · [pack-01-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-01-portrait-2.zip) |
+| pack-02 | [pack-02-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-02-landscape-1.zip) · [pack-02-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-02-landscape-2.zip) · [pack-02-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-02-portrait-1.zip) · [pack-02-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-02-portrait-2.zip) |
+| pack-03 | [pack-03-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-03-landscape-1.zip) · [pack-03-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-03-landscape-2.zip) · [pack-03-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-03-portrait-1.zip) · [pack-03-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-03-portrait-2.zip) |
+| pack-04 | [pack-04-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-04-landscape-1.zip) · [pack-04-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-04-landscape-2.zip) · [pack-04-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-04-portrait-1.zip) · [pack-04-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-04-portrait-2.zip) |
+| pack-05 | [pack-05-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-05-landscape-1.zip) · [pack-05-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-05-landscape-2.zip) · [pack-05-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-05-portrait-1.zip) · [pack-05-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-05-portrait-2.zip) |
+| pack-06 | [pack-06-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-06-landscape-1.zip) · [pack-06-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-06-landscape-2.zip) · [pack-06-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-06-portrait-1.zip) · [pack-06-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-06-portrait-2.zip) |
+| pack-07 | [pack-07-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-07-landscape-1.zip) · [pack-07-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-07-landscape-2.zip) · [pack-07-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-07-portrait-1.zip) · [pack-07-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-07-portrait-2.zip) |
+| pack-08 | [pack-08-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-08-landscape-1.zip) · [pack-08-landscape-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-08-landscape-2.zip) · [pack-08-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-08-portrait-1.zip) · [pack-08-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-08-portrait-2.zip) |
+| pack-09 | [pack-09-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-09-landscape-1.zip) · [pack-09-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-09-portrait-1.zip) · [pack-09-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-09-portrait-2.zip) · [pack-09-portrait-3.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-09-portrait-3.zip) |
+| pack-10 | [pack-10-landscape-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-10-landscape-1.zip) · [pack-10-portrait-1.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-10-portrait-1.zip) · [pack-10-portrait-2.zip](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/pack-10-portrait-2.zip) |
+
+Checksums of the zips: [SHA256SUMS](https://github.com/weyfy/remarkable-art-sleep-screens/releases/download/v1/SHA256SUMS).
 
 ## Put them on the tablet
 
